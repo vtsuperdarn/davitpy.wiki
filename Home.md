@@ -12,7 +12,7 @@
 
 ### Other useful module(s)
 
-* h5py: HDF5 file I/O
+* [h5py](http://code.google.com/p/h5py/): HDF5 file I/O
 
 ### Other python project(s) we may want to look into...
 
