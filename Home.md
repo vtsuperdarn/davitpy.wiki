@@ -1,1 +1,20 @@
-Welcome to the davitpy wiki!
+### Welcome to the DaViT-py wiki!
+
+### Required modules
+
+* [IPython](http://ipython.org/): this is an interactive interface making visualization and other simple operations much easier. I recommend watching the following [video](http://ipython.org/videos.html) to get to know this fundamental layer to python (also helps getting to know python syntax and simple commands)
+
+* [NumPy](http://numpy.scipy.org/): provides most of the data manipulation functions, including arrays, data files I/O... 
+
+* [SciPy](http://www.scipy.org/): provides more advanced data analysis functions, such as fitting routines, fft...
+
+* [Matplotlib](http://matplotlib.sourceforge.net/): plotting library designed to reproduce matlab-like plots (includes mapping tools, see [basemap](http://matplotlib.github.com/basemap/))
+
+### Other useful module(s)
+
+* h5py: HDF5 file I/O
+
+### Other python project(s) we may want to look into...
+
+* [SpacePy](http://spacepy.lanl.gov/) (LANL)
+
