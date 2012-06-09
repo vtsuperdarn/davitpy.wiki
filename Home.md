@@ -26,7 +26,7 @@ A simple install script for Ubuntu and MacOS is provided to install all the requ
 
 * [AstroPy](http://www.astropy.org/)
 
-## Useful tutorials
+### Useful tutorials
 
 * [Python Boot Camp](https://sites.google.com/site/pythonbootcamp/lectures)
 
