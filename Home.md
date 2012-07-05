@@ -33,3 +33,5 @@ A simple install script for Ubuntu and MacOS is provided to install all the requ
 * [Python tips, tricks and hacks](http://www.siafoo.net/article/52)
 
 * [SciPy lecture notes](http://scipy-lectures.github.com/)
+
+* [A quick video tutorial about h5py](http://www.youtube.com/watch?v=dEtC6bRcjvc)
