@@ -35,3 +35,7 @@ A simple install script for Ubuntu and MacOS is provided to install all the requ
 * [SciPy lecture notes](http://scipy-lectures.github.com/)
 
 * [A quick video tutorial about h5py](http://www.youtube.com/watch?v=dEtC6bRcjvc)
+
+### For Windows users
+
+* [Python Extension Packages for Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/): provides unofficial 32- and 64-bit Windows binaries for many scientific open-source extension packages such as NumPy, SciPy, and Matplotlib.
