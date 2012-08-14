@@ -40,6 +40,8 @@ A simple install script for Ubuntu and MacOS is provided to install all the requ
 
 * [A video overview of SpacePy](http://archive.org/details/Scipy2010-StevenK.Morley-Spacepy-APython-basedLibraryOfToolsFor)
 
+* [Python speed](http://wiki.python.org/moin/PythonSpeed/)
+
 ### For Windows users
 
 * [Python Extension Packages for Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/): provides unofficial 32- and 64-bit Windows binaries for many scientific open-source extension packages such as NumPy, SciPy, and Matplotlib.
