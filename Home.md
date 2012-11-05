@@ -45,3 +45,5 @@ A simple install script for Ubuntu and MacOS is provided to install all the requ
 ### For Windows users
 
 * [Python Extension Packages for Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/): provides unofficial 32- and 64-bit Windows binaries for many scientific open-source extension packages such as NumPy, SciPy, and Matplotlib.
+
+* [Getting IPython Notebook running on Windows 7](http://jaket.is-a-geek.com/blog/computer/getting-ipython-notebook-running-on-windows-7): Once you've installed IPython, open a command prompt and change to the C:\Python27\Scripts directory.  Using easy_install (see link), install the pandas and tornado packages.  You will then be able to run Notebook from the command prompt within the Python27\Scripts directory (but not an IPython terminal).
