@@ -16,9 +16,9 @@ A simple install script for Ubuntu and MacOS is provided to install all the requ
 
 * [Matplotlib](http://matplotlib.sourceforge.net/): plotting library designed to reproduce matlab-like plots (includes mapping tools, see [basemap](http://matplotlib.github.com/basemap/))
 
-### Other useful module(s)
-
 * [h5py](http://code.google.com/p/h5py/): HDF5 file I/O
+
+* [pyMongo](http://api.mongodb.org/python/current/): python interface to MongoDB
 
 ### Other python project(s) we may want to look into...
 
