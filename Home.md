@@ -29,6 +29,8 @@ A simple install script for Ubuntu and MacOS is provided to install all the requ
 ### Useful tutorials
 
 * A short introduction to python and other helpful hints for the VT SuperDARN group ([Git Repository](https://github.com/vtsuperdarn/python_tutorial), [Wiki](https://github.com/vtsuperdarn/python_tutorial/wiki)): This includes install instruction for Python on various platform, IPython notebooks full of examples and instructions on how to set-up an IPython notebook server. 
+
+* [Codecademy](http://www.codecademy.com/tracks/python) Basic training in Python
     
 * [Git cheatsheet](http://ndpsoftware.com/git-cheatsheet.html)
 
