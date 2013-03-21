@@ -1,7 +1,5 @@
 ## Welcome to the DaViT-py wiki!
 
-This is very-very-very-far from distribution-ready...!
-
 ### Install
 
 A simple install script for Ubuntu and MacOS is provided to install all the required packages. Then just clone this repository wherever you want it, edit your environment variables and start contributing!
