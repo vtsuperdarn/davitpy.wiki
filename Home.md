@@ -1,5 +1,8 @@
 ## Welcome to the DaViT-py wiki!
 
+HELP US find a new definitive name for DaViTpy that will speak to the space science community:
+https://docs.google.com/forms/d/1f54Tx_KPDBe-Fp5tA6duiXqXjOPLV4M1d57tCnToTas/viewform
+
 ### Install
 
 A simple install script for Ubuntu and MacOS is provided to install all the required packages. Then just clone this repository wherever you want it, edit your environment variables and start contributing!
