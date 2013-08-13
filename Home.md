@@ -16,7 +16,7 @@ https://docs.google.com/forms/d/1f54Tx_KPDBe-Fp5tA6duiXqXjOPLV4M1d57tCnToTas/vie
 
 ### Install
 
-Install instructions are provided in the accompanying [README.md](https://github.com/vtsuperdarn/RSTLite/blob/master/README.md). Since we are still developing some fundamental aspects of this toolkit, the install process can still be a bit bumpy, but it will eventually become easier.
+Install instructions are provided in the accompanying [README.md](https://github.com/vtsuperdarn/davitpy/blob/master/README.md). Since we are still developing some fundamental aspects of this toolkit, the install process can still be a bit bumpy, but it will eventually become easier.
 
 If you have any questions, or encounter any bug, please contact us either through the [issues reporting page](https://github.com/vtsuperdarn/davitpy/issues) or our [Google User Group](https://groups.google.com/forum/?fromgroups&hl=en#!forum/davitpy-users).
 
