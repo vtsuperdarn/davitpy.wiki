@@ -1,4 +1,14 @@
 ## Welcome to the DaViT-py wiki!
+***
+
+### Contents
+* [Install](#install)
+* [Dependencies](#dependencies)
+* [Useful tutorials](#useful-tutorials)
+* [For Windows users](#for-windows-users)
+* [Other related python project(s)](other-related-python-projects)
+
+***
 
 HELP US find a new definitive name for DaViTpy that will speak to the space science community:
 https://docs.google.com/forms/d/1f54Tx_KPDBe-Fp5tA6duiXqXjOPLV4M1d57tCnToTas/viewform
