@@ -2,11 +2,11 @@
 ***
 
 ### Contents
-* [Install](.#install)
-* [Dependencies](.#dependencies)
-* [Useful tutorials](.#useful-tutorials)
-* [For Windows users](.#for-windows-users)
-* [Other related python project(s)](.#other-related-python-projects)
+* [Install](./wiki#install)
+* [Dependencies](./wiki#dependencies)
+* [Useful tutorials](./wiki#useful-tutorials)
+* [For Windows users](./wiki#for-windows-users)
+* [Other related python project(s)](./wiki#other-related-python-projects)
 
 ***
 
