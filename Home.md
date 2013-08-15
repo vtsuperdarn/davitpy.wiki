@@ -4,6 +4,7 @@
 ### Contents
 * [Install](./wiki#install)
 * [Dependencies](./wiki#dependencies)
+* [Modules](./wiki#modules)
 * [Useful tutorials](./wiki#useful-tutorials)
 * [For Windows users](./wiki#for-windows-users)
 * [Other related python project(s)](./wiki#other-related-python-projects)
@@ -38,6 +39,13 @@ We tried to keep that list short... and failed. But be assured, all of these mod
 * [Fortran](http://gcc.gnu.org/wiki/GFortran)
 
 Whenever possible, we have designed install scripts for various systems, which should help you install most of these dependencies. However, you may have to get your hands dirty and install some of these yourself. 
+
+### Modules
+
+* GME: GeoMagnetic Environment, includes data from multiple sources (Kp, AE/AU/AL, A/SYMH, Dst, POES...)
+* PyDARN: SuperDARN data access and plotting
+* Models: multiple space science models (IRI, IGRF, MSIS, Tsyganenko, AACGM) and ray-tracing
+* Utils: general useful tools
 
 ### Useful tutorials
 
