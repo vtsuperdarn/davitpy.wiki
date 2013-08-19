@@ -5,8 +5,8 @@
 * [Install](./wiki#install)
 * [Dependencies](./wiki#dependencies)
 * [Modules](./wiki#modules)
-* [Useful tutorials](./Tutorials)
-* [For Windows users](./Windows)
+* [Useful tutorials](./wiki/Tutorials)
+* [For Windows users](./wiki/Windows)
 * [Other related python project(s)](./wiki#other-related-python-projects)
 
 ***
