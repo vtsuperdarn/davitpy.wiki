@@ -5,8 +5,8 @@
 * [Install](./wiki#install)
 * [Dependencies](./wiki#dependencies)
 * [Modules](./wiki#modules)
-* [Useful tutorials](./wiki#useful-tutorials)
-* [For Windows users](./wiki#for-windows-users)
+* [Useful tutorials](./Tutorials)
+* [For Windows users](./Windows)
 * [Other related python project(s)](./wiki#other-related-python-projects)
 
 ***
@@ -40,47 +40,13 @@ We tried to keep that list short... and failed. But be assured, all of these mod
 
 Whenever possible, we have designed install scripts for various systems, which should help you install most of these dependencies. However, you may have to get your hands dirty and install some of these yourself. 
 
+
 ### Modules
 
 * GME: GeoMagnetic Environment, includes data from multiple sources (Kp, AE/AU/AL, A/SYMH, Dst, POES...)
 * PyDARN: SuperDARN data access and plotting
 * Models: multiple space science models (IRI, IGRF, MSIS, Tsyganenko, AACGM) and ray-tracing
 * Utils: general useful tools
-
-### Useful tutorials
-
-#### Python
-
-* A short introduction to python and other helpful hints for the VT SuperDARN group ([Git Repository](https://github.com/vtsuperdarn/python_tutorial), [Wiki](https://github.com/vtsuperdarn/python_tutorial/wiki)): This includes install instruction for Python on various platform, IPython notebooks full of examples and instructions on how to set-up an IPython notebook server. 
-
-* [Codecademy](http://www.codecademy.com/tracks/python) Basic training in Python
-
-* [Udacity - CS101](https://www.udacity.com/course/cs101)
-
-* [Python Boot Camp](https://sites.google.com/site/pythonbootcamp/lectures)
-
-* [Python tips, tricks and hacks](http://www.siafoo.net/article/52)
-
-* [Python speed](http://wiki.python.org/moin/PythonSpeed/)
-
-#### Python modules
-
-* [SciPy lecture notes](http://scipy-lectures.github.com/)
-
-* [A quick video tutorial about h5py](http://www.youtube.com/watch?v=dEtC6bRcjvc)
-
-* [A video overview of SpacePy](http://archive.org/details/Scipy2010-StevenK.Morley-Spacepy-APython-basedLibraryOfToolsFor)
-
-#### Git/Github
-    
-* [Git cheatsheet](http://ndpsoftware.com/git-cheatsheet.html)
-
-
-### For Windows users
-
-* [Python Extension Packages for Windows](http://www.lfd.uci.edu/~gohlke/pythonlibs/): provides unofficial 32- and 64-bit Windows binaries for many scientific open-source extension packages such as NumPy, SciPy, and Matplotlib.
-
-* [Getting IPython Notebook running on Windows 7](http://jaket.is-a-geek.com/blog/computer/getting-ipython-notebook-running-on-windows-7): Once you've installed IPython, open a Windows command prompt and change to the C:\Python27\Scripts directory.  Using easy_install (see link), install the pandas and tornado packages.  You will then be able to run Notebook using the Windows command prompt from within the Python27\Scripts directory (but NOT an IPython terminal).
 
 
 ### Other related python project(s)
