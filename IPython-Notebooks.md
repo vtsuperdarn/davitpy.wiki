@@ -21,10 +21,10 @@ And create a hashed password using
 
 Save the hashed password you obtained, then exit ipython and run
 
+    $ cd ~
     $ openssl req -x509 -nodes -days 365 -newkey rsa:1024 -keyout ipycert.pem -out ipycert.pem
-    $ sudo mv ipycert.pem /etc/ssl/certs/ipycert.pem
 
-Then open the ~/.config/ipython/profile_nbserver/ipython_notebook_config.py and add the following lines (replace the IP address and hashed password with the relevant information)
+Then open the ~/.config/ipython/profile_nbserver/ipython_notebook_config.py and add the following lines (replace the certificate path, IP address and hashed password with the relevant information)
 
     c = get_config()
 
@@ -32,7 +32,7 @@ Then open the ~/.config/ipython/profile_nbserver/ipython_notebook_config.py and 
     c.IPKernelApp.pylab = 'inline'  # if you want plotting support always
 
     # Notebook config
-    c.NotebookApp.certfile = u'/etc/ssl/certs/ipycert.pem'
+    c.NotebookApp.certfile = u'/absolute/path/to/your/home/directory/ipycert.pem'
     c.NotebookApp.ip = '*' # Replace '*' with your IP (i.e., sd-work0.ece.vt.edu)
     c.NotebookApp.open_browser = False
     c.NotebookApp.password = u'sha1:bcd259ccf...your hashed password here'
