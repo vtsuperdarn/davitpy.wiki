@@ -6,6 +6,7 @@
 * [Dependencies](./wiki#dependencies)
 * [Modules](./wiki#modules)
 * [Useful tutorials](./wiki/Tutorials)
+* [IPython notebooks](./wiki/IPython-Notebooks)
 * [For Windows users](./wiki/Windows)
 * [Other related python project(s)](./wiki#other-related-python-projects)
 
