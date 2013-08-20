@@ -1,7 +1,6 @@
 ## Setting-up an IPython Notebook server (on Ubuntu)
 
-This is a bonus step for more advanced use of IPython.
-Assuming you have installed all of the above, follow these instructions to set-up a notebook server (adapted from [here](http://ipython.org/ipython-doc/rel-0.13.1/interactive/htmlnotebook.html)).
+IPython notebooks provide a useful interface to python running in a browser. It is possible to make this interface accessible from anywhere by making it into a min-server (adapted from [here](http://ipython.org/ipython-doc/rel-0.13.1/interactive/htmlnotebook.html)).
 
 First create a nbserver ipython profile
 
